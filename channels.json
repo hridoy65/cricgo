@@ -234,14 +234,6 @@
         "status": "pending"
     },
     {
-        "name": "Eastt Bengal vs Punjab",
-        "image": "https://cdn.img4every1.org/league/indian-super-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "England vs Ukraine",
         "image": "https://cdn.img4every1.org/league/fifa-womens-world-cup/logo.webp",
         "group-title": "Football Live Events",
@@ -332,6 +324,22 @@
     {
         "name": "Sharks vs Stormers",
         "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sporting CP vs Marítimo",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "West Ham Utd vs Sheffield United",
+        "image": "https://cdn.img4every1.org/league/efl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
