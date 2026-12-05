@@ -162,9 +162,9 @@
         "status": "pending"
     },
     {
-        "name": "Pakistan vs Sri Lanka",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
+        "name": "Bayer Leverkusen vs Borussia M'gladbach",
+        "image": "https://cdn.img4every1.org/league/bundesliga-streams/logo.webp",
+        "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
@@ -226,8 +226,32 @@
         "status": "pending"
     },
     {
+        "name": "Goa vs Mumbai City",
+        "image": "https://cdn.img4every1.org/league/indian-super-league/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Inter Kashi vs Mohun Bagan",
+        "image": "https://cdn.img4every1.org/league/indian-super-league/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Leicester Tigers vs Harlequins",
         "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Liverpool vs Chelsea",
+        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -244,6 +268,14 @@
     {
         "name": "Newcastle vs Gloucester",
         "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Racing Santander vs Deportivo La Coruña",
+        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
