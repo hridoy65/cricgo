@@ -162,7 +162,7 @@
         "status": "pending"
     },
     {
-        "name": "Aston Villa vs Crystal Palace",
+        "name": "Arsenal vs Spurs",
         "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
@@ -170,32 +170,16 @@
         "status": "pending"
     },
     {
-        "name": "Bayer Leverkusen vs Borussia M'gladbach",
-        "image": "https://cdn.img4every1.org/league/bundesliga-streams/logo.webp",
+        "name": "Barcelona vs Celta Vigo",
+        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Bolton Wanderers vs Blackburn Rovers",
-        "image": "https://cdn.img4every1.org/league/efl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Bournemouth vs Hull City",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Bulls vs Lions",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "name": "Barrow vs Kidderminster Harriers",
+        "image": "https://cdn.img4every1.org/league/english-fa-cup/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -210,24 +194,8 @@
         "status": "pending"
     },
     {
-        "name": "Cardiff Blues vs Ulster",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "England vs Ukraine",
-        "image": "https://cdn.img4every1.org/league/fifa-womens-world-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Exeter Chiefs vs Sale Sharks",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "name": "Everton vs Fulham",
+        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -242,47 +210,15 @@
         "status": "pending"
     },
     {
-        "name": "Goa vs Mumbai City",
-        "image": "https://cdn.img4every1.org/league/indian-super-league/logo.webp",
+        "name": "Lecce vs Napoli",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Inter Kashi vs Mohun Bagan",
-        "image": "https://cdn.img4every1.org/league/indian-super-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Leeds United vs Ipswich Town",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Leicester Tigers vs Harlequins",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Liverpool vs Chelsea",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Manchester United vs Coventry City",
+        "name": "Manchester City vs Brentford",
         "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
@@ -298,40 +234,16 @@
         "status": "pending"
     },
     {
-        "name": "Newcastle vs Gloucester",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "name": "Sporting Braga vs Arouca",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Racing Santander vs Deportivo La Coruña",
-        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Saracens vs Northampton",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Scarlets vs Connacht",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Sharks vs Stormers",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "name": "Sunderland vs Newcastle United",
+        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -395,14 +307,6 @@
     },
     {
         "name": "Adesanya vs Magomedov",
-        "image": "https://cdn.img4every1.org/league/ufc-streams-free/logo.webp",
-        "group-title": "UFC Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "UFC Fight Night : Prelims",
         "image": "https://cdn.img4every1.org/league/ufc-streams-free/logo.webp",
         "group-title": "UFC Live Events",
         "url": "",
