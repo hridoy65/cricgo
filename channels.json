@@ -1,5 +1,13 @@
 [
     {
+        "name": "New England Patriots vs Minnesota Vikings",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "A Sports HD",
         "image": "https://crichd.mobi/assets/channels/asports.webp",
         "group-title": "Cricket Channels",
@@ -170,48 +178,8 @@
         "status": "pending"
     },
     {
-        "name": "Bayer Leverkusen vs Besiktas",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Benfica vs OFI",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Bolton Wanderers vs Wrexham",
         "image": "https://cdn.img4every1.org/league/efl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Brighton vs Monaco",
-        "image": "https://cdn.img4every1.org/league/conference-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Celtic vs Omonia Nicosia",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Crystal Palace vs Jagiellonia Bialystok",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -226,49 +194,17 @@
         "status": "pending"
     },
     {
-        "name": "Hearts vs Borac Banja Luka",
-        "image": "https://cdn.img4every1.org/league/conference-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Juventus vs Hapoel Be'er Sheva",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Leicester City vs Sheffield Wednesday",
-        "image": "https://cdn.img4every1.org/league/league-one/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Milan vs Sunderland",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Real Sociedad vs Torreense",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Tottenham Hotspur vs Charlton Athletic",
         "image": "https://cdn.img4every1.org/league/wsl-streams/logo.webp",
         "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Snooker Shoot Out",
+        "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
+        "group-title": "Snooker Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
@@ -298,8 +234,24 @@
         "status": "pending"
     },
     {
+        "name": "PGA / LPGA Golf",
+        "image": "https://cdn.img4every1.org/league/pga-tour/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "WBBL T20",
         "image": "https://img.crichd.ch/league/big-bash-league/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "World Darts Championship",
+        "image": "https://cdn.img4every1.org/league/darts-live-stream-free/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
