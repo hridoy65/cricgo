@@ -1,13 +1,5 @@
 [
     {
-        "name": "Buffalo Bills vs Green Bay Packers",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "A Sports HD",
         "image": "https://crichd.mobile/assets/channels/asports.webp",
         "group-title": "Cricket Channels",
@@ -186,6 +178,14 @@
         "status": "pending"
     },
     {
+        "name": "Snooker Scottish Open",
+        "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
+        "group-title": "Snooker Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Asia Cup Rising Stars",
         "image": "https://img.crichd.ch/league/asia-cup/logo.webp",
         "group-title": "Sports Live Events",
@@ -204,14 +204,6 @@
     {
         "name": "ILT20 2026",
         "image": "https://img.crichd.ch/league/ilt20/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "PGA / LPGA Golf",
-        "image": "https://cdn.img4every1.org/league/pga-tour/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
