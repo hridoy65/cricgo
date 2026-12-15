@@ -178,6 +178,54 @@
         "status": "pending"
     },
     {
+        "name": "Barcelona vs Real Zaragoza",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Manchester City vs Bradford City",
+        "image": "https://cdn.img4every1.org/league/league-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Málaga vs Europa",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Real Betis vs Zamora",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sevilla vs Cartagena",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Villarreal vs Antequera",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Snooker Scottish Open",
         "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
         "group-title": "Snooker Live Events",
