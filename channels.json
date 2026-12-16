@@ -60,6 +60,12 @@
         "url": "https://playerr03.com/embed.php?v=sony1c|Referer=https://playerso.top/|playRef=https://playerr03.com/"
     },
     {
+        "name": "Sony Sports Ten 2",
+        "image": "https://crichd.mobile/assets/channels/ten2.webp",
+        "group-title": "Cricket Channels",
+        "url": "https://playerr03.com/embed.php?v=ten2endia|Referer=https://playerso.top/|playRef=https://playerr03.com/"
+    },
+    {
         "name": "Sony Sports Ten 3",
         "image": "https://crichd.mobile/assets/channels/ten3.webp",
         "group-title": "Cricket Channels",
@@ -130,6 +136,14 @@
         "image": "https://crichd.mobile/assets/channels/willowextra.webp",
         "group-title": "Cricket Channels",
         "url": "https://playerr03.com/embed.php?v=wextres5|Referer=https://playerso.top/|playRef=https://playerr03.com/"
+    },
+    {
+        "name": "India vs Sri Lanka",
+        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
         "name": "Ajax vs Getafe",
