@@ -60,12 +60,6 @@
         "url": "https://playerr03.com/embed.php?v=sony1c|Referer=https://playerso.top/|playRef=https://playerr03.com/"
     },
     {
-        "name": "Sony Sports Ten 2",
-        "image": "https://crichd.mobile/assets/channels/ten2.webp",
-        "group-title": "Cricket Channels",
-        "url": "https://playerr03.com/embed.php?v=ten2endia|Referer=https://playerso.top/|playRef=https://playerr03.com/"
-    },
-    {
         "name": "Sony Sports Ten 3",
         "image": "https://crichd.mobile/assets/channels/ten3.webp",
         "group-title": "Cricket Channels",
@@ -165,6 +159,14 @@
         "name": "Snooker Scottish Open",
         "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
         "group-title": "Snooker Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "IPL Auction",
+        "image": "https://images.crichd.ad/league/ipl/logo.webp",
+        "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
