@@ -138,88 +138,24 @@
         "url": "https://playerr03.com/embed.php?v=wextres5|Referer=https://playerso.top/|playRef=https://playerr03.com/"
     },
     {
-        "name": "Australia vs New Zealand",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Bangladesh vs South Africa",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "England vs Australia",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "India vs New Zealand",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "India vs Sri Lanka",
-        "image": "https://img.crichd.ch/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Barcelona vs Real Zaragoza",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "name": "Ajax vs Getafe",
+        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Manchester City vs Bradford City",
-        "image": "https://cdn.img4every1.org/league/league-cup/logo.webp",
+        "name": "Brighton vs Panathinaikos",
+        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Málaga vs Europa",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Real Betis vs Zamora",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Sevilla vs Cartagena",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Villarreal vs Antequera",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "name": "Hearts vs Paphos",
+        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -229,38 +165,6 @@
         "name": "Snooker Scottish Open",
         "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
         "group-title": "Snooker Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Asia Cup Rising Stars",
-        "image": "https://img.crichd.ch/league/asia-cup/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "BBL T20",
-        "image": "https://img.crichd.ch/league/big-bash-league/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "ILT20 2026",
-        "image": "https://img.crichd.ch/league/ilt20/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "WBBL T20",
-        "image": "https://img.crichd.ch/league/big-bash-league/logo.webp",
-        "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
