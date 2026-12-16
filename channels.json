@@ -56,14 +56,6 @@
         "status": "pending"
     },
     {
-        "name": "PSG vs Mamelodi Sundowns",
-        "image": "https://cdn.img4every1.org/league/intercontinental-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Sporting CP vs Atlético CP",
         "image": "https://cdn.img4every1.org/league/taca-de-portugal/logo.webp",
         "group-title": "Football Live Events",
@@ -75,14 +67,6 @@
         "name": "Snooker Scottish Open",
         "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
         "group-title": "Snooker Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "ILT20 2026",
-        "image": "https://images.crichd.ad/league/ilt20/logo.webp",
-        "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
