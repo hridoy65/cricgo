@@ -8,56 +8,20 @@
         "status": "pending"
     },
     {
-        "name": "Ajax vs Getafe",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
+        "name": "Australia vs New Zealand",
+        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+        "sources": {
+            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+        }
     },
     {
-        "name": "Benfica vs Tondela",
-        "image": "https://cdn.img4every1.org/league/taca-de-portugal/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Brighton vs Panathinaikos",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Crewe Alexandra vs Salford City",
-        "image": "https://cdn.img4every1.org/league/league-two/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Everton vs Fleetwood Town",
-        "image": "https://cdn.img4every1.org/league/league-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Hearts vs Paphos",
-        "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Real Madrid vs Real Ávila",
-        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
+        "name": "Perth Glory vs Sydney FC",
+        "image": "https://cdn.img4every1.org/league/australia-a-league/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
