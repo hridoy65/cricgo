@@ -1,31 +1,23 @@
 [
     {
-        "name": "England vs South Africa",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "A Sports": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Cricket 2": "https://bhalocast.pro/atofplay.php?v=dodosky2&secure=m1lko&expires=123456|Referer=https://playsza.ru/|playRef=https://bhalocast.pro/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
-        "name": "ILT20 2026",
-        "image": "https://images.crichd.ad/league/ilt20/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricLife 2": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Ten Sports": "https://fn/uembed.php?v=tenspk|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willowbuzz|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
+        "name": "Los Angeles Chargers vs San Francisco 49ers",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
         "name": "Ajax vs Getafe",
         "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Benfica vs Tondela",
+        "image": "https://cdn.img4every1.org/league/taca-de-portugal/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -40,8 +32,32 @@
         "status": "pending"
     },
     {
+        "name": "Crewe Alexandra vs Salford City",
+        "image": "https://cdn.img4every1.org/league/league-two/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Everton vs Fleetwood Town",
+        "image": "https://cdn.img4every1.org/league/league-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Hearts vs Paphos",
         "image": "https://cdn.img4every1.org/league/europa-league/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Real Madrid vs Real Ávila",
+        "image": "https://cdn.img4every1.org/league/copa-del-rey/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
