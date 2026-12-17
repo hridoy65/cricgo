@@ -1,28 +1,5 @@
 [
     {
-        "name": "Australia vs New Zealand",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
-        "name": "BBL T20",
-        "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricGo 8": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
         "name": "England vs South Africa",
         "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
         "group-title": "Cricket Live Events",
@@ -32,6 +9,18 @@
             "Cricket 2": "https://bhalocast.pro/atofplay.php?v=dodosky2&secure=m1lko&expires=123456|Referer=https://playsza.ru/|playRef=https://bhalocast.pro/",
             "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+        }
+    },
+    {
+        "name": "ILT20 2026",
+        "image": "https://images.crichd.ad/league/ilt20/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
+        "sources": {
+            "CricLife 2": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Ten Sports": "https://fn/uembed.php?v=tenspk|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willowbuzz|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
         }
     },
     {
