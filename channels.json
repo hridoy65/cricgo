@@ -1,26 +1,143 @@
 [
     {
-        "name": "BBL T20",
-        "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
+        "name": "ILT20 2026",
+        "image": "https://images.crichd.ad/league/ilt20/logo.webp",
         "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
+        "url": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
         "sources": {
-            "CricGo 8": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
+            "CricLife 2": "https://fn/uembed.php?v=criclife2|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Ten Sports": "https://fn/uembed.php?v=tenspk|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willowbuzz|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
         }
     },
     {
-        "name": "England vs South Africa",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "A Sports": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Cricket 2": "https://bhalocast.pro/atofplay.php?v=dodosky2&secure=m1lko&expires=123456|Referer=https://playsza.ru/|playRef=https://bhalocast.pro/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
+        "name": "Bayern München vs Werder Bremen",
+        "image": "https://cdn.img4every1.org/league/bundesliga-streams/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Bristol Bears vs Harlequins",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Exeter Chiefs vs Northampton",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Glasgow Warriors vs Leinster",
+        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Gloucester vs Saracens",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Inter Milan vs Lecce",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Lazio vs Frosinone",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Munster vs Scarlets",
+        "image": "https://cdn.img4every1.org/league/champions-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Ospreys vs Ulster",
+        "image": "https://cdn.img4every1.org/league/champions-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sale Sharks vs Leicester Tigers",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sharks vs Bulls",
+        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Stormers vs Lions",
+        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "West Brom vs Sheffield United",
+        "image": "https://cdn.img4every1.org/league/efl-streams/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Zebre vs Benetton Treviso",
+        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Dragons vs Cardiff Rugby",
+        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
+        "group-title": "Rugby Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Newcastle vs Bath Rugby",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Rugby Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
         "name": "Snooker Scottish Open",
