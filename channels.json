@@ -1,16 +1,5 @@
 [
     {
-        "name": "BBL T20",
-        "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricGo 8": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
         "name": "England vs South Africa",
         "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
         "group-title": "Cricket Live Events",
