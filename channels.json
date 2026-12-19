@@ -16,6 +16,38 @@
         "status": "pending"
     },
     {
+        "name": "Atlanta Hawks vs Orlando Magic",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Chicago Bulls vs Dallas Mavericks",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Los Angeles Lakers vs Denver Nuggets",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Washington Wizards vs Brooklyn Nets",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Devin Haney vs Liam Paro",
         "image": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
         "group-title": "Boxing Live Events",
@@ -24,12 +56,16 @@
         "status": "pending"
     },
     {
-        "name": "Arouca vs Casa Pia",
-        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
+        "name": "Australia vs New Zealand",
+        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+        "sources": {
+            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+        }
     },
     {
         "name": "Bristol Bears vs Harlequins",
