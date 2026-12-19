@@ -1,29 +1,19 @@
 [
     {
-        "name": "England vs South Africa",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "A Sports": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Cricket 2": "https://bhalocast.pro/atofplay.php?v=dodosky2&secure=m1lko&expires=123456|Referer=https://playsza.ru/|playRef=https://bhalocast.pro/",
-            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
+        "name": "Buffalo Bills vs Chicago Bears",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
-        "name": "India vs Sri Lanka",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=cricgo2|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricGo 2": "https://fn/uembed.php?v=cricgo2|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Star Sports 1": "https://fn/uembed.php?v=star1kibich5|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Star Sports 1 Tamil": "https://fn/uembed.php?v=startam2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Star Sports 3": "https://fn/uembed.php?v=star3in|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
+        "name": "Philadelphia Eagles vs Seattle Seahawks",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
         "name": "AC Milan vs Como",
@@ -42,24 +32,8 @@
         "status": "pending"
     },
     {
-        "name": "Bayer Leverkusen vs Eintracht Frankfurt",
-        "image": "https://cdn.img4every1.org/league/bundesliga-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Bournemouth vs Coventry City",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Brentford vs Newcastle United",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
+        "name": "Barcelona vs Real Sociedad",
+        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -74,24 +48,8 @@
         "status": "pending"
     },
     {
-        "name": "Espanyol vs Valencia",
-        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Exeter Chiefs vs Northampton",
         "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Fulham vs Leeds United",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -106,32 +64,8 @@
         "status": "pending"
     },
     {
-        "name": "Gloucester vs Saracens",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Liverpool vs Tottenham Hotspur",
         "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Manchester United vs Hull City",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Parma vs Sassuolo",
-        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -146,16 +80,8 @@
         "status": "pending"
     },
     {
-        "name": "Sale Sharks vs Leicester Tigers",
-        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Sevilla vs Racing Santander",
-        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
+        "name": "Roma vs Juventus",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -170,33 +96,9 @@
         "status": "pending"
     },
     {
-        "name": "Stormers vs Lions",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Villarreal vs Osasuna",
         "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
         "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Zebre vs Benetton Treviso",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Dragons vs Cardiff Rugby",
-        "image": "https://cdn.img4every1.org/league/united-rugby-championship/logo.webp",
-        "group-title": "Rugby Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
