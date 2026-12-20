@@ -72,14 +72,6 @@
         "status": "pending"
     },
     {
-        "name": "Atlanta Hawks vs Orlando Magic",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Chicago Bulls vs Dallas Mavericks",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -128,14 +120,6 @@
         "status": "pending"
     },
     {
-        "name": "Devin Haney vs Liam Paro",
-        "image": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
-        "group-title": "Boxing Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Australia vs New Zealand",
         "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
         "group-title": "Cricket Live Events",
@@ -148,8 +132,48 @@
         }
     },
     {
+        "name": "Atletico Madrid vs Celta Vigo",
+        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Bologna vs Fiorentina",
         "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Brighton vs Ipswich",
+        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Bristol Bears vs Harlequins",
+        "image": "https://cdn.img4every1.org/league/premiership-rugby-cup/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Cagliari vs Torino",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Crystal Palace vs Sunderland",
+        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -166,6 +190,14 @@
     {
         "name": "Rayo Vallecano vs Málaga",
         "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Stuttgart vs Freiburg",
+        "image": "https://cdn.img4every1.org/league/bundesliga-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
