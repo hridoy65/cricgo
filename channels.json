@@ -1,38 +1,6 @@
 [
     {
-        "name": "Las Vegas Raiders vs Denver Broncos",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Los Angeles Rams vs Dallas Cowboys",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Minnesota Vikings vs Detroit Lions",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "New York Jets vs Arizona Cardinals",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "NFL Redzone",
         "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
         "group-title": "American Football Live Events",
         "url": "",
@@ -56,23 +24,7 @@
         "status": "pending"
     },
     {
-        "name": "Houston Rockets vs Toronto Raptors",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Los Angeles Clippers vs Indiana Pacers",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Miami Heat vs Sacramento Kings",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
@@ -88,23 +40,7 @@
         "status": "pending"
     },
     {
-        "name": "Phoenix Suns vs Memphis Grizzlies",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "San Antonio Spurs vs New Orleans Pelicans",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Utah Jazz vs Cleveland Cavaliers",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
@@ -145,14 +81,6 @@
             "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
         }
-    },
-    {
-        "name": "Snooker Scottish Open",
-        "image": "https://cdn.img4every1.org/league/snooker/logo.webp",
-        "group-title": "Snooker Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
     },
     {
         "name": "World Darts Championship",
