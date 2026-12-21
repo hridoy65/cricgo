@@ -1,53 +1,5 @@
 [
     {
-        "name": "Minnesota Vikings vs Detroit Lions",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Atlanta Hawks vs Oklahoma City Thunder",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Boston Celtics vs Detroit Pistons",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Los Angeles Clippers vs Indiana Pacers",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Milwaukee Bucks vs Golden State Warriors",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "San Antonio Spurs vs New Orleans Pelicans",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Australia vs New Zealand",
         "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
         "group-title": "Cricket Live Events",
