@@ -1,5 +1,29 @@
 [
     {
+        "name": "Golden State Warriors vs Dallas Mavericks",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Oklahoma City Thunder vs Detroit Pistons",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Washington Wizards vs Toronto Raptors",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
@@ -9,6 +33,77 @@
             "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/"
         }
+    },
+    {
+        "name": "India vs Sri Lanka",
+        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+        "sources": {
+            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Star Sports 1": "https://fn/uembed.php?v=star1kibich5|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Star Sports 1 Hindi": "https://fn/uembed.php?v=star4b|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Star Sports 1 Tamil": "https://fn/uembed.php?v=startam2c|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Star Sports 1 Telugu": "https://fn/uembed.php?v=startel2u|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+        }
+    },
+    {
+        "name": "Inter Milan vs Lazio",
+        "image": "https://cdn.img4every1.org/league/supercoppa-italiana/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Mansfield Town vs Leyton Orient",
+        "image": "https://cdn.img4every1.org/league/league-one/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sporting Braga vs Academico Viseu",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Sporting CP vs Estoril",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Arizona State Sun Devils at Washington Huskies",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Delaware Blue Hens at Miami RedHawks",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Toledo Rockets at Georgia Southern Eagles",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
     },
     {
         "name": "World Darts Championship",
