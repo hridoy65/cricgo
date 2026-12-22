@@ -8,6 +8,22 @@
         "status": "pending"
     },
     {
+        "name": "Los Angeles Clippers vs Denver Nuggets",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Los Angeles Lakers vs Indiana Pacers",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Miami Heat vs Chicago Bulls",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -72,71 +88,15 @@
         "status": "pending"
     },
     {
-        "name": "Australia vs New Zealand",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
+        "url": "https://fn/uembed.php?v=dodosky2|Referer=https://playsza.ru/|playRef=https://fn/",
         "sources": {
-            "CricGo 8": "https://fn/uembed.php?v=cricgo8|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
-        }
-    },
-    {
-        "name": "England vs South Africa",
-        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
-        "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
-        "sources": {
-            "A Sports": "https://fn/uembed.php?v=asports3c|Referer=https://playsza.ru/|playRef=https://fn/",
             "Cricket 2": "https://fn/uembed.php?v=dodosky2|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/"
         }
-    },
-    {
-        "name": "Chelsea vs Aston Villa",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Porto vs Famalicão",
-        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Real Betis vs Athletic Club",
-        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Rio Ave vs Benfica",
-        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
     },
     {
         "name": "World Darts Championship",
