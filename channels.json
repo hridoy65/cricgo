@@ -50,31 +50,7 @@
         }
     },
     {
-        "name": "Inter Milan vs Lazio",
-        "image": "https://cdn.img4every1.org/league/supercoppa-italiana/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Sporting CP vs Estoril",
-        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Arizona State Sun Devils at Washington Huskies",
-        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Toledo Rockets at Georgia Southern Eagles",
         "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
