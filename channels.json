@@ -1,5 +1,21 @@
 [
     {
+        "name": "Philadelphia Eagles vs Houston Texans",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Jake Paul vs Cedric Doumbe",
+        "image": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
+        "group-title": "Boxing Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
@@ -26,8 +42,24 @@
         }
     },
     {
+        "name": "San Diego State Aztecs at UNLV Rebels",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "World Darts Championship",
         "image": "https://cdn.img4every1.org/league/darts-live-stream-free/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Wyoming Cowboys at Tulane Green Wave",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
