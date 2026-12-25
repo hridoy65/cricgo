@@ -1,5 +1,21 @@
 [
     {
+        "name": "Chicago Bears vs Green Bay Packers",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "San Antonio Spurs vs New York Knicks",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
