@@ -8,7 +8,39 @@
         "status": "pending"
     },
     {
-        "name": "San Antonio Spurs vs New York Knicks",
+        "name": "Los Angeles Rams vs Seattle Seahawks",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Boston Celtics vs Miami Heat",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Golden State Warriors vs Denver Nuggets",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Los Angeles Lakers vs Philadelphia 76ers",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Minnesota Timberwolves vs Oklahoma City Thunder",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
