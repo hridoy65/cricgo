@@ -1,13 +1,5 @@
 [
     {
-        "name": "Philadelphia Eagles vs Houston Texans",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
@@ -32,14 +24,6 @@
             "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
         }
-    },
-    {
-        "name": "San Diego State Aztecs at UNLV Rebels",
-        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
     },
     {
         "name": "World Darts Championship",
