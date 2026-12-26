@@ -32,6 +32,30 @@
         "status": "pending"
     },
     {
+        "name": "Chicago Bulls vs Detroit Pistons",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Dallas Mavericks vs Phoenix Suns",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "LA Clippers vs Memphis Grizzlies",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Orlando Magic vs Toronto Raptors",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -106,14 +130,6 @@
         }
     },
     {
-        "name": "Hull City vs Liverpool",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Manchester City vs Newcastle United",
         "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
         "group-title": "Football Live Events",
@@ -147,14 +163,6 @@
     },
     {
         "name": "Minnesota Golden Gophers at UCF Knights",
-        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Virginia Cavaliers at Northwestern Wildcats",
         "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
