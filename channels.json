@@ -8,23 +8,7 @@
         "status": "pending"
     },
     {
-        "name": "Boston Celtics vs Miami Heat",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Golden State Warriors vs Denver Nuggets",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Los Angeles Lakers vs Philadelphia 76ers",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
@@ -40,14 +24,26 @@
         "status": "pending"
     },
     {
+        "name": "Australia vs New Zealand",
+        "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
+        "group-title": "Cricket Live Events",
+        "url": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+        "sources": {
+            "CricLife 1": "https://fn/uembed.php?v=criclife1|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
+            "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
+        }
+    },
+    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
         "group-title": "Cricket Live Events",
-        "url": "https://fn/uembed.php?v=dodosky2|Referer=https://playsza.ru/|playRef=https://fn/",
+        "url": "https://fn/uembed.php?v=cricgo2|Referer=https://playsza.ru/|playRef=https://fn/",
         "sources": {
-            "Cricket 2": "https://fn/uembed.php?v=dodosky2|Referer=https://playsza.ru/|playRef=https://fn/",
+            "CricGo 2": "https://fn/uembed.php?v=cricgo2|Referer=https://playsza.ru/|playRef=https://fn/",
             "Fox Sports Cricket": "https://fn/uembed.php?v=fox501a|Referer=https://playsza.ru/|playRef=https://fn/",
-            "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/"
+            "Willow 2": "https://fn/uembed.php?v=wextres5|Referer=https://playsza.ru/|playRef=https://fn/"
         }
     },
     {
