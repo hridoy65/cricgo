@@ -1,24 +1,8 @@
 [
     {
-        "name": "Indianapolis Colts vs Cincinnati Bengals",
-        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-        "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Minnesota Vikings vs Washington Commanders",
         "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
         "group-title": "American Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Brooklyn Nets vs New Orleans Pelicans",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
@@ -41,22 +25,6 @@
     },
     {
         "name": "LA Clippers vs Memphis Grizzlies",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Orlando Magic vs Toronto Raptors",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Utah Jazz vs Indiana Pacers",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
@@ -112,14 +80,6 @@
             "Willow": "https://fn/uembed.php?v=willow2c|Referer=https://playsza.ru/|playRef=https://fn/",
             "Willow HD": "https://fn/uembed.php?v=hdwillow3c|Referer=https://playsza.ru/|playRef=https://fn/"
         }
-    },
-    {
-        "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
-        "group-title": "Sports Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
     },
     {
         "name": "Minnesota Golden Gophers at UCF Knights",
