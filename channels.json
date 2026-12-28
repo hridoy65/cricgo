@@ -16,14 +16,6 @@
         "status": "pending"
     },
     {
-        "name": "Detroit Pistons vs Portland Trail Blazers",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Golden State Warriors vs Minnesota Timberwolves",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -41,14 +33,6 @@
     },
     {
         "name": "Los Angeles Lakers vs Memphis Grizzlies",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "San Antonio Spurs vs Atlanta Hawks",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
