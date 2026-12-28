@@ -1,5 +1,45 @@
 [
     {
+        "name": "Detroit Lions vs New York Giants",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Boston Celtics vs Cleveland Cavaliers",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Denver Nuggets vs Minnesota Timberwolves",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Phoenix Suns vs Golden State Warriors",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Toronto Raptors vs New Orleans Pelicans",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Australia vs New Zealand",
         "image": "https://images.crichd.ad/league/international-cricket/logo.webp",
         "group-title": "Cricket Live Events",
@@ -16,8 +56,40 @@
         "status": "pending"
     },
     {
+        "name": "Gil Vicente vs Arouca",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Porto vs Nacional",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
+        "group-title": "Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Army Black Knights at Virginia Tech Hokies",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Duke Blue Devils at Arizona Wildcats",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
