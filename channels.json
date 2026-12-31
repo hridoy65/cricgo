@@ -8,14 +8,6 @@
         "status": "pending"
     },
     {
-        "name": "Detroit Pistons vs New Orleans Pelicans",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
         "name": "Golden State Warriors vs Houston Rockets",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -33,14 +25,6 @@
     },
     {
         "name": "Phoenix Suns vs Philadelphia 76ers",
-        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
-        "group-title": "Basketball Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Washington Wizards vs Toronto Raptors",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
         "url": "",
