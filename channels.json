@@ -1,5 +1,29 @@
 [
     {
+        "name": "Jacksonville Jaguars vs Washington Commanders",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Los Angeles Chargers vs Kansas City Chiefs",
+        "image": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
+        "group-title": "American Football Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Atlanta Hawks vs Dallas Mavericks",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
         "name": "Charlotte Hornets vs Cleveland Cavaliers",
         "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
         "group-title": "Basketball Live Events",
@@ -8,9 +32,49 @@
         "status": "pending"
     },
     {
-        "name": "Floyd Mayweather vs Matty Floyd",
-        "image": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
-        "group-title": "Boxing Live Events",
+        "name": "Chicago Bulls vs Los Angeles Lakers",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Denver Nuggets vs New York Knicks",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Golden State Warriors vs Brooklyn Nets",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Indiana Pacers vs Minnesota Timberwolves",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Miami Heat vs New Orleans Pelicans",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Oklahoma City Thunder vs Utah Jazz",
+        "image": "https://cdn.img4every1.org/league/nba-streams/logo.webp",
+        "group-title": "Basketball Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
@@ -32,8 +96,8 @@
         "status": "pending"
     },
     {
-        "name": "Arsenal vs Ipswich",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
+        "name": "AC Milan vs Monza",
+        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -48,40 +112,16 @@
         "status": "pending"
     },
     {
-        "name": "Brentford vs Crystal Palace",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
+        "name": "Barcelona vs Espanyol",
+        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Hull City vs Sunderland",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Lazio vs Fiorentina",
-        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Liverpool vs Coventry City",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
-        "group-title": "Football Live Events",
-        "url": "",
-        "sources": {},
-        "status": "pending"
-    },
-    {
-        "name": "Nottm Forest vs Fulham",
-        "image": "https://cdn.img4every1.org/league/epl-streams/logo.webp",
+        "name": "Nice vs Monaco",
+        "image": "https://cdn.img4every1.org/league/french-ligue-1/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -120,16 +160,16 @@
         "status": "pending"
     },
     {
-        "name": "Torino vs Venezia",
-        "image": "https://cdn.img4every1.org/league/serie-a-live-stream-free/logo.webp",
+        "name": "Sporting CP vs Santa Clara",
+        "image": "https://cdn.img4every1.org/league/liga-portugal/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
         "status": "pending"
     },
     {
-        "name": "Valencia vs Levante",
-        "image": "https://cdn.img4every1.org/league/laliga-streams/logo.webp",
+        "name": "Texas Longhorns vs Wake Forest Demon Deacons",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Football Live Events",
         "url": "",
         "sources": {},
@@ -138,6 +178,30 @@
     {
         "name": "BBL T20",
         "image": "https://images.crichd.ad/league/big-bash-league/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Iowa State Cyclones at LSU Tigers",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Memphis Tigers at Louisiana Tech Bulldogs",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
+        "group-title": "Sports Live Events",
+        "url": "",
+        "sources": {},
+        "status": "pending"
+    },
+    {
+        "name": "Ohio Bobcats at North Dakota State Bison",
+        "image": "https://cdn.img4every1.org/league/college-football/logo.webp",
         "group-title": "Sports Live Events",
         "url": "",
         "sources": {},
